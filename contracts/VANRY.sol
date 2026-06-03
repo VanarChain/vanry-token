@@ -12,8 +12,8 @@ contract VANRY is ERC20PresetMinterPauser, ERC20Capped {
 
     string public constant TOKEN_NAME = "VANRY";
     string public constant TOKEN_SYMBOL = "VANRY";
-    uint256 public constant MAX_SUPPLY = 2400000000;
-    uint256 public constant INITIAL_SUPPLY = 1200000000;
+    uint256 public constant MAX_SUPPLY = 10000000000;
+    uint256 public constant INITIAL_SUPPLY = 10000000000;
 
     event TokensMinted(address indexed _beneficiary, uint256 _amount, string _context);
 
